@@ -1,0 +1,12 @@
+# Private overlays: kept locally, never committed (ADR-0003)
+**/my-brands.md
+*.private.*
+private/
+
+# Real intake sheets carry personal data. The template is the only spreadsheet that ships.
+*.xlsx
+!skills/str-listing-writer/assets/intake-template.xlsx
+
+__pycache__/
+*.pyc
+.DS_Store

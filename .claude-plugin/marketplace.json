@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "str-skills",
+  "description": "Agent skills for short-term rental hosts and investors. Italy-first, global fallback.",
+  "owner": {
+    "name": "Simone Guarneri",
+    "url": "https://simoneguarneri.com"
+  },
+  "plugins": [
+    {
+      "name": "str-skills",
+      "description": "Listing writer, compliance check, market research and deal analyzer for short-term rentals.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "str-skills",
+  "description": "Listing writer, compliance check, market research and deal analyzer for short-term rentals. Italy-first, global fallback.",
+  "author": {
+    "name": "Simone Guarneri",
+    "url": "https://simoneguarneri.com"
+  },
+  "license": "MIT"
+}
