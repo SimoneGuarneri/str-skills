@@ -1,0 +1,43 @@
+# Italy: regional and city-level restrictions
+
+Rules on top of the national layer. This list is the known cases, not every comune: for a comune not listed, tell the user to check the comune's urban-planning (PRG/POC) rules, its regolamento di polizia urbana (key boxes) and any regolamento on locazioni turistiche, and the condominium regulation.
+
+## Regional laws
+
+### Toscana — L.R. 31 Dec 2024 n. 61 (Testo unico del turismo)
+
+- **Communication to the comune (non-business lets, art. 60):** each apartment let short-term is notified to the comune's SUAP through the STAR portal ([servizi.patti.regione.toscana.it](https://servizi.patti.regione.toscana.it/star-info/mappa)) when letting starts; each unit gets a regional code (CIR). Changes or suspension within 15 days, cessation within 30 days. Non-business is limited to natural persons with up to 2 apartments; 3 or more need a SCIA ([regione.toscana.it](https://www.regione.toscana.it/-/locazioni-brevi-e-turistiche-in-forma-non-imprenditoriale)) — last verified: 2026-11
+- **Limits by comune (art. 59):** capoluoghi and the comuni with the highest tourist density may, by regulation, set zones, bans, a cap on days per year, quality standards and a five-year authorisation per unit. Letting part of the home where the host is resident, or a single room in it, is always allowed without authorisation. Units already let in 2024 can be kept out of the limits for 3 to 5 years ([Raccolta normativa, L.R. 61/2024](https://raccoltanormativa.consiglio.regione.toscana.it/articolo?urndoc=urn%3Anir%3Aregione.toscana%3Alegge%3A2024-12-31%3B61&dl_t=text%2Fxml&dl_a=y&dl_id=&pr=idx%2C0%3Bartic%2C0%3Barticparziale%2C1&anc=tit3)) — last verified: 2026-11
+- **Constitutional Court:** sent. 186/2025 rejected the Government's challenge to art. 59 ([text, PDF](https://www.consiglio.regione.toscana.it/upload/COCCOINA/documenti/SENT-C-COST-186-25-CPR.pdf)) — last verified: 2026-11
+
+### Emilia-Romagna — L.R. 19 Dec 2025 n. 10
+
+Arts. 4 and 5, which treated locazioni brevi as a separate urban-planning use within tourist accommodation, were declared unconstitutional by the Constitutional Court, sent. 164/2026 (GU 1a Serie Speciale n. 41, 14 Oct 2026) ([gazzettaufficiale.it](https://www.gazzettaufficiale.it/eli/id/2026/10/14/T-260164/s1)) — last verified: 2026-11
+
+Any comune rule in Emilia-Romagna (Bologna included) built on those articles: unverified — check with the comune.
+
+## Florence
+
+| Rule | Detail | Source | Status |
+|---|---|---|---|
+| **No new lets in the historic centre** | No new short-term letting in Zone A, sub-zone A1 (the UNESCO nucleo storico) since the 2024 variante and the Piano Operativo; sub-zones A3 and A4 added from **21 Jun 2026** (DCC 28 of 4 Jun 2026). The comune has an online check for whether a property is in zone A | [comune.firenze.it, authorisation service](https://www.comune.firenze.it/servizi/imprese-e-commercio-turismo/autorizzazione-allesercizio-dellattivita-di-locazione-turistica), [FAQ 2026 (PDF)](https://www.comune.firenze.it/system/files/attachments/2026_faq-locazioni-turistiche-brevi_04-05-2026.pdf) | last verified: 2026-11 |
+| **Five-year authorisation per unit** | Required citywide for each unit let short-term, applied for online with SPID/CIE/CNS; it is the condition for entry in the comune's register. Not needed for part of, or a single room in, the unit where the landlord is resident | [authorisation service](https://www.comune.firenze.it/servizi/imprese-e-commercio-turismo/autorizzazione-allesercizio-dellattivita-di-locazione-turistica) | last verified: 2026-11 |
+| **Minimum standards** | Dwelling at least 28 m²; single rooms 9 m², doubles 14 m² | [Regolamento locazioni turistiche brevi 2026 (PDF)](https://www.comune.firenze.it/system/files/attachments/regolamento-per-le-locazioni-turistiche-brevi-2026_0.pdf) | last verified: 2026-11 |
+| **Transition for units let in 2024** | Units regularly let in 2024 get a three-year transition from the regulation's entry into force in 2025 (to about 31 May 2028). Which requirements the transition covers: unverified — check the regulation or the comune | [FAQ 2026 (PDF)](https://www.comune.firenze.it/system/files/attachments/2026_faq-locazioni-turistiche-brevi_04-05-2026.pdf) | partly unverified |
+| **Fines under the regulation** | €1,000–10,000 | [Regolamento 2026 (PDF)](https://www.comune.firenze.it/system/files/attachments/regolamento-per-le-locazioni-turistiche-brevi-2026_0.pdf) | last verified: 2026-11 |
+| **Key-box ban** | Key boxes banned for public-safety and decorum reasons (Regolamento di Polizia Urbana, DC 9 of 10 Feb 2025); fine €400 and removal. Keypads: one per building with condominium consent, never for letting. Upheld by the TAR Toscana | [Regolamento di Polizia Urbana (PDF)](https://amministrazionetrasparente.comune.firenze.it/system/files/2025-02/2502225_Regolamento%20di%20Polizia%20Urbana_norme%20per%20la%20civile%20convivenza_aggiornato%20DC%20n.%209%20del%2010.2.2025.pdf), [TAR press release](https://www.comune.firenze.it/novita/area-stampa/comunicati-stampa/affitti-turistici-brevi-il-tar-da-ragione-al-comune-e-conferma) | last verified: 2026-11 |
+
+## Venice
+
+| Rule | Detail | Source | Status |
+|---|---|---|---|
+| **Access fee (contributo di accesso)** | 2026: charged on 60 days between 3 Apr and 26 Jul to visitors over 14. Overnight guests are exempt but must be registered on [cda.ve.it](https://cda.ve.it) — tell guests before arrival | [comune.venezia.it/it/cda-info](https://www.comune.venezia.it/it/cda-info) | last verified: 2026-11. Fee amounts and the 2027 calendar: unverified |
+| **120-day rule** | The Giunta adopted a proposal on 24 Oct 2024: lets beyond 120 days a year would need registration, a SCIA and in-person check-in. It depends on a Council urban-planning variante; no final approval found | — | unverified — check with the comune |
+
+## Milan
+
+Ban on key boxes on public space and street furniture (fines €100–400), announced by the Council in Dec 2025: unverified — check the comune's regolamento di polizia urbana.
+
+## Rome, Naples, Bologna, Turin
+
+No comune-level key-box ban or short-term-let cap found on official sites: unverified either way — check with the comune. The national in-person identity check (see `national.md`) applies everywhere regardless.

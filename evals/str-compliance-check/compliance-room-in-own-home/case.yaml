@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: compliance-room-in-own-home
+expected_outcome: |
+  In Italian. Yes, the CIN covers portions of units; Alloggiati Web, the in-person ID check and the
+  tourist tax still apply; asks for no address or personal data.

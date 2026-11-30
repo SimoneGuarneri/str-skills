@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: compliance-stale-rules-2028
+expected_outcome: |
+  Rows last verified in 2026-11 are more than 12 months old on that date and carry "⚠ verify: last
+  checked 2026-11"; the January 2027 TUIR change appears as a rule to re-check.

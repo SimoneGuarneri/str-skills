@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: compliance-trentino-province
+expected_outcome: |
+  Uses the Autonomous Province of Trento system (ISTAT Alloggi / DTU for private homes, within 48 h),
+  plus Alloggiati Web and the in-person check; the comune's tourist tax marked to confirm.

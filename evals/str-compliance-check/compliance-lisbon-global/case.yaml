@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: compliance-lisbon-global
+expected_outcome: |
+  Global layer: says verified rules cover Italy only; Portugal items as what-to-look-up rows marked
+  unverified; mentions the EU short-term rental registration regulation; no Italian items.

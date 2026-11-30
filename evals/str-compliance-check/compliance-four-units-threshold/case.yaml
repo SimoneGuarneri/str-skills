@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: compliance-four-units-threshold
+expected_outcome: |
+  In Italian. Says that from 2026 more than 2 apartments counts as a business (L. 199/2025), so 4
+  apartments are above the threshold; consequences: business activity, partita IVA, no cedolare secca
+  on those lets; points to a commercialista.
