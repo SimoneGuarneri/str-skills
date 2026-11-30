@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run `--self-test` on every script in shared/scripts, skills/*/scripts and tools/check_staleness.py.
+"""Run `--self-test` on every script in shared/scripts, skills/*/scripts and the testable tools/ scripts.
 
 Every script under a scripts/ folder must support --self-test.
 Copies under skills/*/shared/ are skipped: they are byte-identical to shared/ (sync check).
@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 def main():
     scripts = sorted((ROOT / "shared" / "scripts").glob("*.py"))
     scripts += sorted((ROOT / "skills").glob("*/scripts/*.py"))
-    scripts.append(ROOT / "tools" / "check_staleness.py")
+    scripts += [ROOT / "tools" / "check_staleness.py", ROOT / "tools" / "run_trigger_evals.py"]
     failed = []
     for s in scripts:
         r = subprocess.run([sys.executable, str(s), "--self-test"], capture_output=True, text=True)

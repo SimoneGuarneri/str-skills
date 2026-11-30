@@ -1,0 +1,58 @@
+name: evals
+
+# Billed model runs: manual only. Needs the ANTHROPIC_API_KEY repo secret. See docs/testing.md.
+on:
+  workflow_dispatch:
+    inputs:
+      skill:
+        description: "Skill to test (empty = all)"
+        default: ""
+      runs:
+        description: "Runs per case / per routing query (1 while iterating, 3 for a release)"
+        default: "1"
+      routing:
+        description: "Also run the routing test (evals/triggers.json)"
+        type: boolean
+        default: true
+
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install -g @anthropic-ai/claude-code
+      # The eval refuses to grant Bash without a sandbox; on Linux that is bubblewrap + socat.
+      # Ubuntu 24.04 blocks unprivileged user namespaces by default, which bubblewrap needs.
+      - name: Sandbox backend for shell tools
+        run: |
+          sudo apt-get update -q && sudo apt-get install -yq bubblewrap socat
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 || true
+      - name: Behavioural evals, with and without the plugin
+        run: |
+          tag=()
+          [ -n "${{ inputs.skill }}" ] && tag=(--tag "${{ inputs.skill }}")
+          claude plugin eval . --trust-plugin --scaffold --no-publish \
+            --allow-tools Write,Edit,Bash,WebSearch,WebFetch \
+            --runs "${{ inputs.runs }}" --threshold 0.8 --max-cost-usd 25 \
+            --report evals-report.html --json evals-result.json "${tag[@]}"
+      - name: Routing test
+        if: ${{ inputs.routing && !cancelled() }}
+        run: |
+          skill=()
+          [ -n "${{ inputs.skill }}" ] && skill=(--skill "${{ inputs.skill }}")
+          python tools/run_trigger_evals.py --bare --runs "${{ inputs.runs }}" "${skill[@]}"
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: eval-report
+          path: |
+            evals-report.html
+            evals-result.json

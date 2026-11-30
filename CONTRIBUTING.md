@@ -2,7 +2,7 @@
 
 ## Adding a country
 
-Each skill has a country layer: `references/italy*.md` for Italy and `references/global.md` for everywhere else. To add a country, create `references/<country>.md` in the skill it applies to, for example `skills/str-compliance-check/references/spain.md`.
+Each skill has a country layer: `references/italy*.md` (or a `references/italy/` folder) for Italy and `references/global.md` for everywhere else. To add a country, create `references/<country>.md` in the skill it applies to, for example `skills/str-compliance-check/references/spain.md`.
 
 Every rule, rate or threshold you add needs two things on its line or in its table row:
 
@@ -35,3 +35,5 @@ python tools/check_frontmatter.py
 python tools/check_staleness.py
 python tools/run_self_tests.py
 ```
+
+Behavioural evals and the routing test are billed model runs; see [docs/testing.md](docs/testing.md).

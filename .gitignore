@@ -10,3 +10,8 @@ private/
 __pycache__/
 *.pyc
 .DS_Store
+
+# Eval run outputs (claude plugin eval)
+evals/results/
+evals-report*.html
+evals-result*.json

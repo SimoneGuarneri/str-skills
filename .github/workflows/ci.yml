@@ -19,3 +19,9 @@ jobs:
       - run: python tools/check_frontmatter.py
       - run: python tools/check_staleness.py
       - run: python tools/run_self_tests.py
+      - name: Worked examples still pass their own scripts
+        run: |
+          python skills/str-listing-writer/scripts/check_limits.py skills/str-listing-writer/examples/synthetic-trastevere/candidates.json
+          python skills/str-market-research/shared/scripts/score.py skills/str-market-research/examples/synthetic-bologna/score-input.json             | diff - skills/str-market-research/examples/synthetic-bologna/score-output.txt
+          python skills/str-deal-analyzer/scripts/deal_calc.py skills/str-deal-analyzer/examples/synthetic-padova/input.json             | diff - skills/str-deal-analyzer/examples/synthetic-padova/output.md
+          python skills/str-deal-analyzer/shared/scripts/score.py skills/str-deal-analyzer/examples/synthetic-padova/score-input.json             | diff - skills/str-deal-analyzer/examples/synthetic-padova/score-output.txt

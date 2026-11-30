@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Check every skills/*/SKILL.md has valid frontmatter: name == folder, description present."""
+"""Check every skills/*/SKILL.md has valid frontmatter: name == folder, short strict-YAML-safe description."""
 import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+# Claude Code fits all skill descriptions into a fixed budget and drops what doesn't fit (eval round 2, 2026-11).
+MAX_DESC = 500
 
 
 def frontmatter(text):
@@ -33,8 +35,10 @@ def main():
         desc = fm.get("description", "").strip()
         if not desc:
             errors.append(f"{d.name}: description missing")
-        elif len(desc) > 1024:
-            errors.append(f"{d.name}: description {len(desc)} chars, max 1024")
+        elif len(desc) > MAX_DESC:
+            errors.append(f"{d.name}: description {len(desc)} chars, max {MAX_DESC} (longer ones get dropped from Claude's skill list)")
+        elif ": " in desc or " #" in desc:
+            errors.append(f"{d.name}: description contains ': ' or ' #', which breaks strict YAML parsers; use ' - ' instead")
     for e in errors:
         print(e)
     print(f"frontmatter: {len(skills)} skill(s), {len(errors)} error(s)")

@@ -11,7 +11,7 @@ Four skills. Each one does a single job, works with no API keys, and runs in Cla
 | `str-market-research` | Investors | Estimates what a property could earn from public data and comps you paste in. It asks for your own estimate before showing the data, then scores the market from 0 to 100. |
 | `str-deal-analyzer` | Investors | Takes a property's numbers from gross to net: Italian tax regime, break-even occupancy, a sensitivity table, and short-term vs medium-term vs long-term rental. |
 
-> Status: skeleton. The skills ship one by one as each passes CI and has a worked example.
+> Status: in testing. Three skills are built (listing writer, compliance check, market research) and are going through the release gate in [docs/testing.md](docs/testing.md); the deal analyzer comes next. Each skill ships when it passes.
 
 ## Install
 
@@ -26,7 +26,7 @@ Four skills. Each one does a single job, works with no API keys, and runs in Cla
 
 ## Italy first, global fallback
 
-Every skill runs the same workflow everywhere. For a property in Italy it loads `references/italy*.md`: national and regional rules, the tax regimes and the regional ISTAT portals. For anywhere else it loads `references/global.md`, a checklist of what to look up locally. To add a country, see [CONTRIBUTING.md](CONTRIBUTING.md).
+Every skill runs the same workflow everywhere. For a property in Italy it loads its Italy files (`references/italy*.md` or `references/italy/`): national and regional rules, the tax regimes and the regional ISTAT portals. For anywhere else it loads `references/global.md`, a checklist of what to look up locally. To add a country, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Not legal or tax advice
 

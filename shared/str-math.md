@@ -51,6 +51,7 @@ Tag every line REAL (from a named source) or ESTIMATED (an assumption, with the 
 - Utilities, internet, condo fees, waste tax
 - Software (PMS or channel manager, pricing tool, smart lock)
 - Insurance; maintenance reserve as a % of gross (never zero)
+- Property tax on the unit, if any (in Italy, IMU on a second home)
 
 **Excluded**
 - Tourist tax: the host collects it and passes it on, so it is neither revenue nor a cost. Leave it out and say so.
@@ -61,6 +62,7 @@ Tag every line REAL (from a named source) or ESTIMATED (an assumption, with the 
 ```
 Operating margin      = Gross revenue − variable costs − fixed costs
 Payback (months)      = Setup cost / average monthly operating margin
+Payback, purchase     = Cash invested (down payment + closing + setup) / monthly cash flow after debt service and tax
 Break-even occupancy  = Annual fixed costs / (ADR × (1 − variable cost %) × 365)
 ```
 
@@ -94,6 +96,8 @@ Computed by `scripts/score.py`. Always quote the breakdown, because two deals wi
 
 Bands: **80–100** strong · **65–79** good, with conditions · **50–64** marginal · **under 50** not advised.
 
+The score rates the operation before financing and tax. Whenever a deal has a mortgage or a known tax regime, show the yearly cash flow after both next to the score; if it is negative, the verdict cannot be a plain "go", whatever the score.
+
 An "unverified" regulation score costs 10 points on purpose: an uncertainty that one phone call can resolve must not pass as an accepted risk.
 
 ## Handoff block
@@ -114,6 +118,10 @@ str_handoff:
   supply_growth_pct: 0.08
   regulation: unverified   # verified_clear | verified_limits | unverified | critical_limits
   offpeak_revenue_share: 0.62
+  asset_fit: 0.7           # 0-1, as in score.py
+  scenarios:               # optional, same units as above
+    conservative: { adr: 125, occupancy: 0.56 }
+    optimistic: { adr: 160, occupancy: 0.74 }
   sources:
     - { figure: adr, label: REAL, source: "InsideBnB, 2026-09 snapshot" }
 ```

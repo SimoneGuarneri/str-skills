@@ -52,7 +52,7 @@ Every figure in a report is tagged REAL (from a named source) or ESTIMATED (an a
 The YAML block `str-market-research` hands to `str-deal-analyzer`. It is defined in `shared/str-math.md`.
 
 **Country layer**:
-The country-specific reference files a skill loads after its generic workflow: `italy*.md`, else `global.md`.
+The country-specific reference files a skill loads after its generic workflow: `italy*.md` or the `italy/` folder, else `global.md`.
 
 ## Italy
 
