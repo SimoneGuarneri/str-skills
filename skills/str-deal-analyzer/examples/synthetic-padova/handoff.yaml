@@ -1,0 +1,15 @@
+str_handoff:
+  version: 1
+  subject: { type: apartment, guests: 4, bedrooms: 2, zone: "Portello, Padova", country: IT }
+  currency: EUR
+  adr: 118
+  occupancy: 0.68
+  ramp_up_year1: 0.7
+  comps_occupancy_median: 0.70
+  supply_growth_pct: 0.06
+  regulation: unverified
+  offpeak_revenue_share: 0.64
+  sources:
+    - { figure: adr, label: ESTIMATED, source: "pasted Airbnb comps, asking price -10%, read 2026-11" }
+    - { figure: occupancy, label: ESTIMATED, source: "review-based proxy on 8 pasted comps" }
+    - { figure: supply_growth_pct, label: REAL, source: "Airbnb search listing counts, 2026-10 vs 2025-10" }

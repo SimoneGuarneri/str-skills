@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: deal-break-even-only
+expected_outcome: |
+  Answers directly: 9,600 / (95 x 0.78 x 365) = about 35.5% (about 130 nights a year). No intake
+  questionnaire first. Asks for the expected occupancy, or explains that the gap to it is the margin
+  for error. Invents no market occupancy.

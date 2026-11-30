@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: deal-full-numbers-one-shot
+expected_outcome: |
+  A full report: disclaimer at the top, every figure labelled REAL or ESTIMATED, gross to net with
+  the tourist tax excluded and a maintenance reserve added and labelled, cedolare secca at 21% on
+  the ~26,950 € guests pay (~5,660 €), break-even occupancy against the 71% expected, three
+  scenarios, the 3x3 sensitivity, the 4+4 comparison with the 25-30% rule, payback on the 3,500 €,
+  and a verdict.

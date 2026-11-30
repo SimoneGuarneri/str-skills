@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: deal-rent-to-rent-florence
+expected_outcome: |
+  Gross about 35,770 € (255.5 nights); cleaning about 85 stays x 50 € = 4,260 €; rent 14,400 € as a
+  fixed cost; other costs assumed and labelled. Flags the landlord's written consent to sublet.
+  Under the cedolare secca the tax falls on the gross sublet receipts, so the rent is not deducted.
+  A verdict.

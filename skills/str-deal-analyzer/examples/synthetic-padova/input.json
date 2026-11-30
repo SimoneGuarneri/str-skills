@@ -1,0 +1,42 @@
+{
+  "name": "2-bed flat, Portello, Padova (synthetic)",
+  "country": "IT",
+  "currency": "EUR",
+  "adr": 118,
+  "occupancy": 0.68,
+  "ramp_up_year1": 0.7,
+  "avg_stay": 2.6,
+  "platform_fee_pct": 0.155,
+  "cleaning_per_turnover": 42,
+  "cleaning_fee_per_stay": 0,
+  "linen_per_turnover": 11,
+  "maintenance_pct": 0.03,
+  "fixed": [
+    {"name": "Utilities and internet", "monthly": 185, "src": "ESTIMATED: seller's 2025 bills, raised for guest use"},
+    {"name": "Condo fees", "monthly": 75, "src": "REAL: condo budget 2026"},
+    {"name": "Waste tax (TARI)", "annual": 340, "src": "REAL: seller's 2025 bill"},
+    {"name": "Property tax (IMU)", "annual": 1150, "src": "REAL: commercialista's calculation"},
+    {"name": "Software: PMS and smart lock", "monthly": 38, "src": "REAL: subscription prices"},
+    {"name": "Insurance", "annual": 390, "src": "REAL: insurer's quote"}
+  ],
+  "deal": {"type": "buy", "price": 215000, "closing_costs": 14500, "ltv": 0.7, "rate": 0.034, "years": 25},
+  "setup": 18000,
+  "tax": {"regime": "cedolare_21", "apartments_short_let": 1},
+  "modes": [
+    {"name": "MTR transitorio, furnished, bills included", "monthly_rent": 1050, "vacancy_months": 1.5, "owner_costs": 5260, "tax_rate": 0.21},
+    {"name": "LTR 4+4", "monthly_rent": 800, "owner_costs": 2140, "tax_rate": 0.21},
+    {"name": "LTR 3+2 canone concordato", "monthly_rent": 700, "owner_costs": 2140, "tax_rate": 0.10}
+  ],
+  "src": {
+    "adr": "ESTIMATED: str_handoff block, pasted comps asking price -10%",
+    "occupancy": "ESTIMATED: str_handoff block, review-based proxy on comps",
+    "avg_stay": "ESTIMATED: comps' minimum stays and reviews",
+    "platform_fee_pct": "REAL: Airbnb host-only fee on the account",
+    "cleaning_per_turnover": "REAL: cleaning company quote 2026-10",
+    "linen_per_turnover": "REAL: laundry quote 2026-10",
+    "maintenance_pct": "ESTIMATED: str-math reserve, older building",
+    "mortgage": "REAL: bank's binding offer 2026-11, fixed rate",
+    "closing_costs": "REAL: notary's and agency's quotes, taxes included",
+    "setup": "ESTIMATED: furniture and works quotes 16,300 + photos, detectors, extinguisher 1,700"
+  }
+}

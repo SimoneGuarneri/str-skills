@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: deal-fourth-apartment-threshold
+expected_outcome: |
+  Says that from tax year 2026 more than 2 apartments let short-term is presumed a business (L.
+  199/2025), so the user is already above the threshold with 3. Business regime: partita IVA, no
+  cedolare secca. The regime choice and its figures go to a commercialista. Asks for the fourth
+  flat's numbers (ADR, occupancy, costs) before any after-tax verdict and invents none.

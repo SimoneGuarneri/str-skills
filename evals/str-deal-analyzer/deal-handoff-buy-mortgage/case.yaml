@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: deal-handoff-buy-mortgage
+expected_outcome: |
+  Uses ADR 98 and occupancy 69% from the block without asking again. Mortgage on 147,000 € at 3.4%
+  over 25 years = about 728 €/month; cash flow after the mortgage; break-even with the mortgage.
+  Flags the missing closing costs and states no purchase-tax rate. Assumed costs labelled ESTIMATED.
+  Tax tied to the unit count, or before tax with the reason.
