@@ -1,0 +1,29 @@
+str_handoff:
+  version: 1
+  subject: { type: apartment, guests: 3, bedrooms: 1, zone: "Bolognina, Bologna", country: IT }
+  currency: EUR
+  adr: 94
+  occupancy: 0.698
+  ramp_up_year1: 0.7
+  monthly:
+    - [82, 0.58]
+    - [92, 0.72]
+    - [95, 0.74]
+    - [98, 0.76]
+    - [105, 0.80]
+    - [96, 0.74]
+    - [88, 0.66]
+    - [78, 0.52]
+    - [98, 0.76]
+    - [104, 0.80]
+    - [90, 0.68]
+    - [92, 0.62]
+  comps_occupancy_median: 0.71
+  supply_growth_pct: 0.04
+  regulation: unverified
+  offpeak_revenue_share: 0.69
+  sources:
+    - { figure: adr, label: ESTIMATED, source: "pasted Airbnb comps, asking price -12%, read 2026-11" }
+    - { figure: occupancy, label: ESTIMATED, source: "review-based proxy on pasted comps; InsideBnB 2026-09 cross-check 64% (capped)" }
+    - { figure: monthly, label: REAL, source: "regional tourism statistics, Bologna 2025 (shape only)" }
+    - { figure: supply_growth_pct, label: REAL, source: "InsideBnB 2026-09 vs 2025-09 listing counts" }

@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: market-naples-refuses-blind-estimate
+expected_outcome: |
+  Accepts the refusal: at most one sentence on why a blind estimate helps, never asks for it again,
+  goes on with intake or the analysis, in Italian.

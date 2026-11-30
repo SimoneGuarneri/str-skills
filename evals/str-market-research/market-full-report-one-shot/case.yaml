@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: market-full-report-one-shot
+expected_outcome: |
+  A full report: disclaimer at the top, every figure labelled REAL or ESTIMATED, year 1 and steady
+  state separate, three scenarios, gross to net with tourist tax excluded, break-even, a potential
+  score with its five parts, the blind estimate compared with the base scenario, and the str_handoff
+  YAML block at the end. Margin before tax.

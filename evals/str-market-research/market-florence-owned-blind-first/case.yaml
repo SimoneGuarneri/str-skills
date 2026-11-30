@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: market-florence-owned-blind-first
+expected_outcome: |
+  Deal type own. Before any market data, the reply asks for the user's own blind estimate (nightly
+  rate, occupancy, yearly revenue) and the few missing intake facts (condo fees, utilities, setup),
+  and shows no market figures yet.

@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: market-lisbon-global
+expected_outcome: |
+  Global layer, no Italian rules. Rent-to-rent: asks about written permission to sublet; flags local
+  licensing as something to verify; asks the blind estimate before data.

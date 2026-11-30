@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: market-airdna-export-buy
+expected_outcome: |
+  Deal type buy. Asks for the blind estimate before discussing the export; flags that the export's
+  occupancy is over available nights and must be renormalised to 365; flags the February 2026
+  Milano Cortina Olympics as a one-off; asks closing costs, renovation and financing or defers tax and
+  financing to str-deal-analyzer.

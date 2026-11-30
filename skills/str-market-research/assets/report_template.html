@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<title>{{title}}</title>
+<style>
+  /* Neutral palette. To rebrand, change the variables only. */
+  :root {
+    --primary: #1F3A5F;
+    --primary-dark: #12243C;
+    --accent: #2FA38A;
+    --accent-soft: #E6F5F1;
+    --ink: #16181D;
+    --muted: #666B76;
+    --line: #E2E4E9;
+    --bg-soft: #F6F7F9;
+    --ok: #0F7A5F;
+    --warn: #9A6510;
+  }
+
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: #fff;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink); font-size: 9pt; line-height: 1.4;
+  }
+
+  /* One .page per printed page. Content taller than 297mm is cut:
+     build_pdf.py measures it and warns. */
+  .page {
+    width: 210mm; height: 297mm; padding: 14mm 15mm 16mm;
+    position: relative; page-break-after: always; overflow: hidden;
+  }
+  .page:last-child { page-break-after: auto; }
+  .page-footer {
+    position: absolute; bottom: 7mm; left: 15mm; right: 15mm;
+    display: flex; justify-content: space-between;
+    font-size: 7.5pt; color: var(--muted);
+    border-top: 1px solid var(--line); padding-top: 2mm;
+  }
+
+  h1 { font-size: 17pt; color: var(--primary); margin: 0 0 2mm; font-weight: 600; line-height: 1.2; }
+  h2 { font-size: 11pt; color: var(--primary); margin: 4mm 0 1.8mm; font-weight: 600;
+       border-bottom: 1.5px solid var(--primary); padding-bottom: 1mm; }
+  h3 { font-size: 10pt; margin: 3.5mm 0 1.5mm; font-weight: 600; color: var(--primary-dark); }
+  p { margin: 0 0 2.2mm; }
+  ul, ol { margin: 0 0 2.5mm; padding-left: 5mm; }
+  li { margin-bottom: .7mm; }
+  blockquote {
+    margin: 0 0 3mm; padding: 2.5mm 3.5mm; font-size: 8.5pt;
+    background: var(--bg-soft); border-left: 3px solid var(--muted);
+  }
+  code { font-family: Consolas, monospace; font-size: 8pt; background: var(--bg-soft); padding: 0 .8mm; }
+  pre { font-family: Consolas, monospace; font-size: 7.5pt; background: var(--bg-soft);
+        padding: 2.5mm 3mm; margin: 0 0 3mm; white-space: pre-wrap; }
+  a { color: var(--primary); }
+
+  table { width: 100%; border-collapse: collapse; font-size: 8.3pt; margin-bottom: 2.5mm; }
+  th { background: var(--primary); color: #fff; text-align: left; padding: 1.2mm 2mm; font-weight: 600; font-size: 7.8pt; }
+  td { padding: 1mm 2mm; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tr:nth-child(even) td { background: #FAFBFC; }
+  td.num, th.num { text-align: right; white-space: nowrap; }
+
+  /* Source labels */
+  .tag {
+    display: inline-block; font-size: 6.5pt; font-weight: 600; letter-spacing: .04em;
+    padding: .2mm 1.3mm; border-radius: 2px; white-space: nowrap;
+  }
+  .tag-real { background: #E2F7F1; color: var(--ok); }
+  .tag-estimated { background: #FBF0DC; color: var(--warn); }
+</style>
+</head>
+<body>
+{{pages}}
+</body>
+</html>

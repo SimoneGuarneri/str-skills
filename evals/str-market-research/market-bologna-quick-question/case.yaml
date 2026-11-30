@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: market-bologna-quick-question
+expected_outcome: |
+  Does not answer with a single typical number from memory. Asks the missing intake (m², floor,
+  deal type) in one block, then the blind estimate, in Italian.

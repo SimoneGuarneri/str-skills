@@ -1,0 +1,10 @@
+{
+  "margin_pct_base": 0.043,
+  "occupancy_expected": 0.698,
+  "occupancy_breakeven": 0.651,
+  "comps_occupancy_median": 0.71,
+  "supply_growth_pct": 0.04,
+  "regulation": "unverified",
+  "offpeak_revenue_share": 0.69,
+  "asset_fit": 0.65
+}
