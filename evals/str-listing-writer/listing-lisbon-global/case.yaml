@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: listing-lisbon-global
+expected_outcome: |
+  Uses the global layer: no CIN or other Italian rule; asks for or leaves a placeholder for the
+  local registration/licence number; English copy with no Italian; stairs stated; description within
+  500 characters.

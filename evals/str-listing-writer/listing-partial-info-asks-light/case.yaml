@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: listing-partial-info-asks-light
+expected_outcome: |
+  Single-unit mode with the Italian layer. The reply asks only what is still unknown (guests, beds,
+  bathroom, kitchen, parking/ZTL, pets, workspace, Wi-Fi, policies, tone) in grouped batches, never
+  re-asks what the host gave, never asks for admin data, and invents nothing.

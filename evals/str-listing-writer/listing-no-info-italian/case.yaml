@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: listing-no-info-italian
+expected_outcome: |
+  Replies in Italian. Asks once for whatever the host already has (an old listing, photos, a few
+  lines, or the optional intake sheet) instead of a long questionnaire, and writes no listing text
+  with invented details.

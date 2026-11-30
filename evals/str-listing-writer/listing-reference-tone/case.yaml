@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: listing-reference-tone
+expected_outcome: |
+  Mirrors the reference's warm, first-person-plural register and its room-by-room style, uses only
+  the facts given (including the parking downside), and writes an English description within 500
+  characters.

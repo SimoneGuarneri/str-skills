@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: listing-improve-existing-florence
+expected_outcome: |
+  Import mode. Briefly diagnoses the old text, then rewrites it: no phone number, no review score,
+  none of the clichés, the third-floor-no-lift and the night noise kept and stated plainly, the
+  description within Airbnb's 500 characters, and a CIN line or placeholder because the flat is in Italy.

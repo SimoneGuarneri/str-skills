@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: listing-booking-only-from-airbnb
+expected_outcome: |
+  Writes only the Booking.com blocks (property, host, neighbourhood) in Italian and English, reshaped
+  rather than copied from the Airbnb text, keeping the CIN and adding no facts the Airbnb text lacks.
