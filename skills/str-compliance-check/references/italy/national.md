@@ -22,7 +22,7 @@ The regime is the one fact that changes the most items: ask for it first.
 - **Display (c.6):** outside the building where the unit is, and in every ad on every channel; intermediaries and platforms must show it too ([art. 13-ter](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-10-18;145~art13ter!vig=2026-11-25)) — last verified: 2026-11
 - **Sanctions (c.9):** no CIN €800–8,000; CIN not displayed or missing from ads €500–5,000 per unit plus removal of the ad; no SCIA when required €2,000–10,000; safety devices missing €600–6,000 per violation (same source) — last verified: 2026-11
 - **Regional override (c.10):** the c.9 fines do not apply where a regional law already sanctions the same conduct (same source) — last verified: 2026-11
-- **Rooms:** c.1 speaks of residential *units*; c.6 and c.9 also cover renting "a portion" of a unit. Whether a room let inside the owner's home gets its own CIN or uses the unit's: unverified — check the Ministry's BDSR FAQ or the region
+- **Rooms:** one CIN per unit. A unit whose rooms are let separately (affittacamere) still has a single CIN; the code's structure shows the type of struttura and whether it is eligible (last verified: 2026-12 (owner))
 
 ## Safety devices tied to the CIN (art. 13-ter c.7)
 
@@ -71,6 +71,6 @@ D.Lgs. 19 June 2026 n. 117 (new Testo unico delle imposte sui redditi) applies f
 - **Art. 207:** definition (up to 30 days, natural persons, outside a business); cedolare secca 26%, reduced to 21% on one unit named in the tax return (c.2), also for sublets and the comodatario (c.3); the regime only for not more than 2 apartments, from tax year 2026 (c.4)
 - **Art. 208:** intermediary duties, the 21% withholding as an advance (c.2), data to the Agenzia by 30 June, tourist-tax responsibility
 
-Sources: [GU n. 152 of 3 Jul 2026, S.O. 26 (PDF)](https://www.gazzettaufficiale.it/eli/gu/2026/07/03/152/so/26/sg/pdf), [Normattiva, original text](https://www.normattiva.it/eli/id/2026/07/03/26G00131/ORIGINAL) — last verified: 2026-11 (original text; consolidated versions after July 2026 not read)
+Sources: [GU n. 152 of 3 Jul 2026, S.O. 26 (PDF)](https://www.gazzettaufficiale.it/eli/gu/2026/07/03/152/so/26/sg/pdf), [Normattiva, original text](https://www.normattiva.it/eli/id/2026/07/03/26G00131/ORIGINAL) — last verified: 2026-11 (original text; consolidated versions after July 2026 not read). Art. 207–208 were amended after July 2026 (owner check, 2026-12; text in force from 2 Jan 2027: [art. 207](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117~art207!vig=2027-01-02), [art. 208](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117~art208!vig=2027-01-02)). The changes are not yet read here: for 2027, say the rates and threshold must be re-checked.
 
-For 2026 income cite DL 50/2017 art. 4; from 2027 cite TUIR art. 207–208, same rates and threshold.
+For 2026 income cite DL 50/2017 art. 4; from 2027 cite TUIR art. 207–208 and flag the amendment above.

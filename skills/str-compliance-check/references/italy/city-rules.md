@@ -23,7 +23,7 @@ Any comune rule in Emilia-Romagna (Bologna included) built on those articles: un
 | **No new lets in the historic centre** | No new short-term letting in Zone A, sub-zone A1 (the UNESCO nucleo storico) since the 2024 variante and the Piano Operativo; sub-zones A3 and A4 added from **21 Jun 2026** (DCC 28 of 4 Jun 2026). The comune has an online check for whether a property is in zone A | [comune.firenze.it, authorisation service](https://www.comune.firenze.it/servizi/imprese-e-commercio-turismo/autorizzazione-allesercizio-dellattivita-di-locazione-turistica), [FAQ 2026 (PDF)](https://www.comune.firenze.it/system/files/attachments/2026_faq-locazioni-turistiche-brevi_04-05-2026.pdf) | last verified: 2026-11 |
 | **Five-year authorisation per unit** | Required citywide for each unit let short-term, applied for online with SPID/CIE/CNS; it is the condition for entry in the comune's register. Not needed for part of, or a single room in, the unit where the landlord is resident | [authorisation service](https://www.comune.firenze.it/servizi/imprese-e-commercio-turismo/autorizzazione-allesercizio-dellattivita-di-locazione-turistica) | last verified: 2026-11 |
 | **Minimum standards** | Dwelling at least 28 m²; single rooms 9 m², doubles 14 m² | [Regolamento locazioni turistiche brevi 2026 (PDF)](https://www.comune.firenze.it/system/files/attachments/regolamento-per-le-locazioni-turistiche-brevi-2026_0.pdf) | last verified: 2026-11 |
-| **Transition for units let in 2024** | Units regularly let in 2024 get a three-year transition from the regulation's entry into force in 2025 (to about 31 May 2028). Which requirements the transition covers: unverified — check the regulation or the comune | [FAQ 2026 (PDF)](https://www.comune.firenze.it/system/files/attachments/2026_faq-locazioni-turistiche-brevi_04-05-2026.pdf) | partly unverified |
+| **Transition for units let in 2024** | Units regularly let in 2024 get a three-year transition from the regulation's entry into force in 2025 (to about 31 May 2028). Still active (last verified: 2026-12 (owner), [holiplanet.com](https://holiplanet.com/it/blogs/news/affitti-brevi-firenze-regole)). Which requirements it covers: check the regulation or the comune | [FAQ 2026 (PDF)](https://www.comune.firenze.it/system/files/attachments/2026_faq-locazioni-turistiche-brevi_04-05-2026.pdf) | partly unverified |
 | **Fines under the regulation** | €1,000–10,000 | [Regolamento 2026 (PDF)](https://www.comune.firenze.it/system/files/attachments/regolamento-per-le-locazioni-turistiche-brevi-2026_0.pdf) | last verified: 2026-11 |
 | **Key-box ban** | Key boxes banned for public-safety and decorum reasons (Regolamento di Polizia Urbana, DC 9 of 10 Feb 2025); fine €400 and removal. Keypads: one per building with condominium consent, never for letting. Upheld by the TAR Toscana | [Regolamento di Polizia Urbana (PDF)](https://amministrazionetrasparente.comune.firenze.it/system/files/2025-02/2502225_Regolamento%20di%20Polizia%20Urbana_norme%20per%20la%20civile%20convivenza_aggiornato%20DC%20n.%209%20del%2010.2.2025.pdf), [TAR press release](https://www.comune.firenze.it/novita/area-stampa/comunicati-stampa/affitti-turistici-brevi-il-tar-da-ragione-al-comune-e-conferma) | last verified: 2026-11 |
 
@@ -31,13 +31,17 @@ Any comune rule in Emilia-Romagna (Bologna included) built on those articles: un
 
 | Rule | Detail | Source | Status |
 |---|---|---|---|
-| **Access fee (contributo di accesso)** | 2026: charged on 60 days between 3 Apr and 26 Jul to visitors over 14. Overnight guests are exempt but must be registered on [cda.ve.it](https://cda.ve.it) — tell guests before arrival | [comune.venezia.it/it/cda-info](https://www.comune.venezia.it/it/cda-info) | last verified: 2026-11. Fee amounts and the 2027 calendar: unverified |
-| **120-day rule** | The Giunta adopted a proposal on 24 Oct 2024: lets beyond 120 days a year would need registration, a SCIA and in-person check-in. It depends on a Council urban-planning variante; no final approval found | — | unverified — check with the comune |
+| **Access fee (contributo di accesso)** | 2026: charged on 60 days between 3 Apr and 26 Jul to visitors over 14. Overnight guests are exempt but must be registered on [cda.ve.it](https://cda.ve.it) — tell guests before arrival | [comune.venezia.it/it/cda-info](https://www.comune.venezia.it/it/cda-info) | last verified: 2026-11. Returns in 2027: the days are published on [cda.ve.it](https://cda.ve.it/it/), amounts not yet (last verified: 2026-12 (owner)) |
+| **120-day rule** | **Not in force.** The Giunta proposal of 24 Oct 2024 (registration, SCIA and in-person check-in beyond 120 days a year) was never approved by the Council. Mention it only if the user asks | — | last verified: 2026-12 (owner) |
 
 ## Milan
 
-Ban on key boxes on public space and street furniture (fines €100–400), announced by the Council in Dec 2025: unverified — check the comune's regolamento di polizia urbana.
+Ban on key boxes on public space and street furniture (fines €100–400), announced by the Council in Dec 2025: not confirmed in the regolamento di polizia urbana. Treat as the grey area below.
 
 ## Rome, Naples, Bologna, Turin
 
 No comune-level key-box ban or short-term-let cap found on official sites: unverified either way — check with the comune. The national in-person identity check (see `national.md`) applies everywhere regardless.
+
+## Key boxes and self check-in (any comune)
+
+Key boxes are a grey area: each comune sets its own rules in its regolamento di polizia urbana, and some ban them (Florence). Don't recommend them. Suggest a smart check-in platform plus a smart lock instead, and remind the user that every guest must still be identified in person (*de visu*, see `national.md`) (last verified: 2026-12 (owner)).

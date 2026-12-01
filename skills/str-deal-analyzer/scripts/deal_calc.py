@@ -412,7 +412,7 @@ def report(d):
         if r == "cedolare_21" and (n_units or 1) > 1:
             flags.append("21% applies to one unit only, designated in the tax return; the others pay 26%.")
         flags.append("Cedolare secca is charged on everything the guest pays, before platform fees and costs.")
-        flags.append("From 1 Jan 2027 the rules move into the new TUIR (art. 207-208) with the same rates.")
+        flags.append("From 1 Jan 2027 the rules move into the new TUIR (art. 207-208), amended since: re-check the rates for 2027.")
         if deal.get("type") == "rent_to_rent":
             flags.append("Sublet income: the cedolare is on gross receipts, so the rent you pay is not deducted.")
     if r in ("irpef", "other") and t.get("base") != "margin":

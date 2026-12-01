@@ -21,9 +21,9 @@ D.Lgs. 19 June 2026 n. 117 (new Testo unico delle imposte sui redditi) applies f
 - **Art. 207:** definition (up to 30 days, natural persons, outside a business); cedolare secca 26%, reduced to 21% on one unit named in the tax return (c.2), also for sublets and the comodatario (c.3); the regime only for not more than 2 apartments, from tax year 2026 (c.4)
 - **Art. 208:** intermediary duties, the 21% withholding as an advance (c.2), data to the Agenzia by 30 June, tourist-tax responsibility
 
-Sources: [GU n. 152 of 3 Jul 2026, S.O. 26 (PDF)](https://www.gazzettaufficiale.it/eli/gu/2026/07/03/152/so/26/sg/pdf), [Normattiva, original text](https://www.normattiva.it/eli/id/2026/07/03/26G00131/ORIGINAL) — last verified: 2026-11 (original text; consolidated versions after July 2026 not read)
+Sources: [GU n. 152 of 3 Jul 2026, S.O. 26 (PDF)](https://www.gazzettaufficiale.it/eli/gu/2026/07/03/152/so/26/sg/pdf), [Normattiva, original text](https://www.normattiva.it/eli/id/2026/07/03/26G00131/ORIGINAL) — last verified: 2026-11 (original text; consolidated versions after July 2026 not read). Art. 207–208 were amended after July 2026 (owner check, 2026-12; text in force from 2 Jan 2027: [art. 207](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117~art207!vig=2027-01-02), [art. 208](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117~art208!vig=2027-01-02)). The changes are not yet read here: for 2027, say the rates and threshold must be re-checked.
 
-The table above holds for 2026 and, under TUIR art. 207–208, for 2027 too. For income from 2027 cite art. 207–208 and add that later amendments to them were not checked.
+The table above holds for 2026. For income from 2027 cite art. 207–208, keep the same computation, and mark it "2027: art. 207–208 amended, re-check rates with a commercialista".
 
 ## The threshold count
 

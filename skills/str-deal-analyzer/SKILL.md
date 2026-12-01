@@ -73,7 +73,7 @@ Apply `references/italy-tax.md`:
 - "Cedolare or forfettario?": the threshold count first, then the cedolare (and IRPEF with the user's rate), and the business-regime figure left to a commercialista.
 - Rent-to-rent under the cedolare: the tax falls on gross receipts and the rent paid is not deducted. Say it; it often decides the deal.
 - The 21% platform withholding is an advance on the tax, not an extra cost.
-- For income from 2027, the same rates and threshold apply under new TUIR art. 207–208 (D.Lgs. 117/2026): cite them, see `references/italy-tax.md`.
+- For income from 2027, cite new TUIR art. 207–208 (D.Lgs. 117/2026) and say they were amended after July 2026, so 2027 rates need re-checking: see `references/italy-tax.md`.
 
 Done when: the report names the regime and the threshold count, cites each rate with its source and date, or says why the figures stop before tax.
 

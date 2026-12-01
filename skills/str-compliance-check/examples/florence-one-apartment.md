@@ -26,7 +26,7 @@ Facts the skill already has: Italy, Toscana, Florence, whole unit, 1 apartment, 
 | 5 | Show the CIN outside the building and in the Airbnb listing | Before the first ad | — | [art. 13-ter c.6](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-10-18;145~art13ter!vig=2026-11-25) — last verified: 2026-11 |
 | 6 | Request Alloggiati Web credentials from the Questura di Firenze | Before the first guest | [alloggiatiweb.poliziadistato.it](https://alloggiatiweb.poliziadistato.it/) | [Questura di Trento, example procedure](https://questure.poliziadistato.it/it/Trento/articolo/5730dd01c7ca5119626382) — last verified: 2026-11 |
 | 7 | Register on the comune's tourist-tax portal | Before the first guest | Comune di Firenze | [comune.firenze.it](https://www.comune.firenze.it/imposta-di-soggiorno-informati) — last verified: 2026-11 |
-| 8 | Find the ISTAT reporting portal for Florence | Before the first guest | unverified | unverified — check with the comune/province |
+| 8 | Register on the Toscana ISTAT portal | Before the first guest | [toscana.motouristoffice.it](https://toscana.motouristoffice.it/) | last verified: 2026-12 (owner) |
 | 9 | Plan check-in without a key box: banned in Florence, €400 fine. The friend meets guests | Before the first guest | — | [Regolamento di Polizia Urbana](https://amministrazionetrasparente.comune.firenze.it/system/files/2025-02/2502225_Regolamento%20di%20Polizia%20Urbana_norme%20per%20la%20civile%20convivenza_aggiornato%20DC%20n.%209%20del%2010.2.2025.pdf) — last verified: 2026-11 |
 
 ### Per booking
@@ -41,7 +41,7 @@ Facts the skill already has: Italy, Toscana, Florence, whole unit, 1 apartment, 
 
 | # | What | Deadline | Where | Source |
 |---|---|---|---|---|
-| 13 | ISTAT monthly data | unverified | unverified | unverified — check with the comune/province |
+| 13 | ISTAT monthly data | Monthly; deadline: check the portal | [toscana.motouristoffice.it](https://toscana.motouristoffice.it/) | last verified: 2026-12 (owner); deadline unverified |
 | 14 | Tourist-tax payments for direct bookings | unverified | Comune portal | unverified — check with the comune |
 | 15 | Annual tourist-tax return, electronic | By 30 June of the following year (2026 rule; see Coming changes) | — | [DL 50/2017 art. 4 c.5-ter](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2017-04-24;50~art4!vig=2026-11-25) — last verified: 2026-11 |
 | 16 | Report changes or suspension to the SUAP | Within 15 days; cessation within 30 | STAR portal | [Regione Toscana](https://www.regione.toscana.it/-/locazioni-brevi-e-turistiche-in-forma-non-imprenditoriale) — last verified: 2026-11 |
@@ -51,7 +51,7 @@ Facts the skill already has: Italy, Toscana, Florence, whole unit, 1 apartment, 
 
 | # | What | Deadline | Where | Source |
 |---|---|---|---|---|
-| 18 | Flat tax (cedolare secca) at 21% on the one unit you designate, or ordinary IRPEF. Your income starts in 2027: same rates under the new TUIR art. 207 | 2027 tax return | Tax return | [GU n. 152 of 3 Jul 2026, S.O. 26 (PDF)](https://www.gazzettaufficiale.it/eli/gu/2026/07/03/152/so/26/sg/pdf), art. 207 — last verified: 2026-11 (original text; consolidated versions after July 2026 not read) |
+| 18 | Flat tax (cedolare secca) at 21% on the one unit you designate, or ordinary IRPEF. Your income starts in 2027, under the new TUIR art. 207, amended since: re-check the rate with a commercialista | 2027 tax return | Tax return | [GU n. 152 of 3 Jul 2026, S.O. 26 (PDF)](https://www.gazzettaufficiale.it/eli/gu/2026/07/03/152/so/26/sg/pdf), art. 207 — last verified: 2026-11 (original text; consolidated versions after July 2026 not read) |
 | 19 | Airbnb withholds 21% of the gross as an advance; you deduct it in the return. From 2027 the same rule sits in TUIR art. 208 c.2 | Each payout | — | [GU n. 152 of 3 Jul 2026, S.O. 26 (PDF)](https://www.gazzettaufficiale.it/eli/gu/2026/07/03/152/so/26/sg/pdf), art. 208 — last verified: 2026-11 (original text; consolidated versions after July 2026 not read) |
 
 ### Not applicable
@@ -66,11 +66,11 @@ Facts the skill already has: Italy, Toscana, Florence, whole unit, 1 apartment, 
 
 ### To confirm locally
 
-- ISTAT portal and deadline for Florence (rows 8, 13): comune or province.
+- ISTAT monthly deadline (row 13): check on the Toscana portal.
 - Tourist-tax payment schedule for direct bookings (row 14): comune.
 - IRPEF vs cedolare secca for your own income (row 18): commercialista.
 
 ### Coming changes
 
-- From 1 Jan 2027 the locazioni brevi tax rules leave DL 50/2017 for the new TUIR (D.Lgs. 117/2026, art. 207–208), with the same 21/26% rates and 2-apartment threshold. Later amendments to those articles: not checked.
+- From 1 Jan 2027 the locazioni brevi tax rules leave DL 50/2017 for the new TUIR (D.Lgs. 117/2026, art. 207–208), amended after July 2026: re-check rates and threshold before the 2027 return.
 - 2027 tourist-tax rates: the temporary national +€2 may lapse. Re-check row 12 in January.
