@@ -118,7 +118,7 @@ str_handoff:
   supply_growth_pct: 0.08
   regulation: unverified   # verified_clear | verified_limits | unverified | critical_limits
   offpeak_revenue_share: 0.62
-  asset_fit: 0.7           # 0-1, as in score.py
+  asset_fit: 0.7           # optional, 0-1, as in score.py
   scenarios:               # optional, same units as above
     conservative: { adr: 125, occupancy: 0.56 }
     optimistic: { adr: 160, occupancy: 0.74 }

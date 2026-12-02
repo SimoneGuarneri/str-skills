@@ -86,7 +86,7 @@ python shared/scripts/score.py --example > score-input.json   # fill it in
 python shared/scripts/score.py score-input.json
 ```
 
-`margin_pct_base`, `occupancy_expected` and `occupancy_breakeven` come from the script's key figures; `comps_occupancy_median`, `supply_growth_pct`, `regulation` and `offpeak_revenue_share` from the block. `asset_fit` is not in the block: ask, or take it from the market report. Show the five parts, never the total alone.
+`margin_pct_base`, `occupancy_expected` and `occupancy_breakeven` come from the script's key figures; `comps_occupancy_median`, `supply_growth_pct`, `regulation` and `offpeak_revenue_share` from the block. `asset_fit` is optional in the block: use it when it's there, otherwise ask, or take it from the market report. Show the five parts, never the total alone.
 
 The score rates the property before financing and tax. When the cash flow after the mortgage or the tax disagrees with the band, the verdict says so and the cash flow decides.
 
