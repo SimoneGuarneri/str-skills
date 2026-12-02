@@ -37,7 +37,7 @@ Each run happens in an isolated home folder, so your own installed skills never 
 
 ## 3. Routing test (billed, before every release)
 
-`evals/triggers.json` holds 50 realistic first messages, in English and Italian, with typos and near-misses: 10 per skill, plus 10 short-term-rental messages that none of ours should take (a review reply, PriceLabs setup, a cleaning checklist). `tools/run_trigger_evals.py` sends each one to Claude with the plugin loaded and records which skill fires. Most bugs show up here as confusion between neighbours: market research vs deal analyzer, compliance vs the listing writer's CIN note.
+`evals/triggers.json` holds 51 realistic first messages, in English and Italian, with typos and near-misses: 10 per skill (11 for market research), plus 10 short-term-rental messages that none of ours should take (a review reply, PriceLabs setup, a cleaning checklist). `tools/run_trigger_evals.py` sends each one to Claude with the plugin loaded and records which skill fires. Most bugs show up here as confusion between neighbours: market research vs deal analyzer, compliance vs the listing writer's CIN note.
 
 ```
 python tools/run_trigger_evals.py --skill str-market-research --runs 3
