@@ -1,5 +1,7 @@
 # Italy: national rules
 
+Data last updated: 2026-12. Change this line at each monthly update.
+
 Load for every Subject in Italy. Regional and local layers: `istat-portals.md` (region), `tourist-tax.md` and `city-rules.md` (comune).
 
 Each rule carries its source and `last verified`. A rule marked **unverified** goes into the checklist as "unverified — check with the region/comune", never as fact.
@@ -62,7 +64,7 @@ There is no national duty for a *non-business* locazione breve to notify the com
 | **Tourist tax responsibility** | Whoever collects the rent (host or intermediary) is responsible for the tourist tax and files the annual return electronically by 30 June of the following year | [DL 50/2017 art. 4 c.5-ter](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2017-04-24;50~art4!vig=2026-11-25) — last verified: 2026-11 |
 | **Co-owners** | When one co-owner signs the contract, only that co-owner can deduct the withholding; the others declare their share | [Agenzia Entrate](https://www.agenziaentrate.gov.it/portale/le-locazioni-brevi-e-la-cedolare-secca) — last verified: 2026-11 |
 
-How co-owned units and units owned by spouses count toward the 2-apartment threshold: unverified — check with a commercialista.
+How the threshold counts: **per taxpayer (persona fisica)**, not per household. Every unit you own or hold a real right on and that is let short-term counts as **one full unit** for each co-owner, whatever the share and whoever signs the contracts. Spouses count separately. So co-owners of one flat can fall into different regimes: the flat may be one sibling's 1st unit and the other's 3rd (last verified: 2026-12 (owner); secondary sources). Lending a unit to someone else on comodato makes the comodatario the one who lets it (TUIR art. 207 c.3), so it counts on their side. Using that only to stay under the threshold may be challenged as *abuso del diritto*: unverified — check with a commercialista.
 
 ### Change on 1 January 2027
 

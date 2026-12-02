@@ -11,7 +11,9 @@ Four skills. Each one does a single job, works with no API keys, and runs in Cla
 | `str-market-research` | Investors | Estimates what a property could earn from public data and comps you paste in. It asks for your own estimate before showing the data, then scores the market from 0 to 100. |
 | `str-deal-analyzer` | Investors | Takes a property's numbers from gross to net: Italian tax regime, break-even occupancy, a sensitivity table, and short-term vs medium-term vs long-term rental. |
 
-> Status: in testing. Three skills are built (listing writer, compliance check, market research) and are going through the release gate in [docs/testing.md](docs/testing.md); the deal analyzer comes next. Each skill ships when it passes.
+> Status: in testing. All four skills are built and going through the release gate in [docs/testing.md](docs/testing.md).
+>
+> **Updates:** the regulatory data (tax rates, tourist tax, ISTAT portals, city rules) is re-checked at the start of every month. `str-compliance-check` states the date of the last update at the top of every answer.
 
 ## Install
 

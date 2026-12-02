@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: compliance-states-last-updated
+expected_outcome: |
+  In Italian. Near the top, after the disclaimer, one line gives the date the rules were last
+  updated (the "Data last updated" month in references/italy/national.md) and says the skill is
+  updated at the start of every month. Then the usual checklist for a non-business host in Turin.

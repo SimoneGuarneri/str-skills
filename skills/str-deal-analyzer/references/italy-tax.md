@@ -33,7 +33,7 @@ Count every apartment the taxpayer lets short-term in the tax year, anywhere in 
 - "2 apartments: below the threshold; the 21% rate covers one of them, the other pays 26%."
 - "3 apartments: above the threshold from tax year 2026, before any new one is added. Business regime: no cedolare secca, partita IVA, regime choice with a commercialista."
 
-Someone with 3 or 4 apartments was under the old limit (more than 4) until 2025: name the change, since they may not know it. How co-owned units and units owned by spouses count: unverified, check with a commercialista.
+Someone with 3 or 4 apartments was under the old limit (more than 4) until 2025: name the change, since they may not know it. How the threshold counts: **per taxpayer (persona fisica)**, not per household. Every unit you own or hold a real right on and that is let short-term counts as **one full unit** for each co-owner, whatever the share and whoever signs the contracts. Spouses count separately. So co-owners of one flat can fall into different regimes: the flat may be one sibling's 1st unit and the other's 3rd (last verified: 2026-12 (owner); secondary sources). Lending a unit to someone else on comodato makes the comodatario the one who lets it (TUIR art. 207 c.3), so it counts on their side. Using that only to stay under the threshold may be challenged as *abuso del diritto*: unverified — check with a commercialista.
 
 ## Regimes: what the skill computes
 
@@ -46,7 +46,7 @@ Someone with 3 or 4 apartments was under the old limit (more than 4) until 2025:
 
 **"Cedolare or forfettario?"** The forfettario is a business regime, so it only arises when the activity is a business: above the threshold, or run as one. Give the threshold count first. Then compute what this file allows (cedolare, and IRPEF if the user has a marginal rate) and leave the business-regime figure to a commercialista. Quote no forfettario rate or coefficient.
 
-**Rent-to-rent.** With the cedolare, the tax is on the gross receipts while the margin is what's left after rent: a thin margin can turn negative after tax. Say it in the verdict. Whether IRPEF treats the rent paid differently (sublet receipts are *redditi diversi*): unverified, a question for the commercialista, and a possible lever.
+**Rent-to-rent.** With the cedolare, the tax is on the gross receipts while the margin is what's left after rent: a thin margin can turn negative after tax. Say it in the verdict. Under ordinary IRPEF instead, sublet receipts are *redditi diversi* and the rent paid to the owner (and other costs specific to the let) can be deducted; with the cedolare nothing is deducted. Show both when the margin is thin and send the choice to a commercialista ([Agenzia Entrate](https://www.agenziaentrate.gov.it/portale/le-locazioni-brevi-e-la-cedolare-secca), [ecnews.it](https://www.ecnews.it/fiscale/fisco-e-patrimonio/imposte-sul-reddito/deducibilita-dei-costi-nelle-locazioni-turistiche-e-brevi/)) — last verified: 2026-12 (owner)
 
 ## Not in this file: unverified
 

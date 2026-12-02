@@ -36,6 +36,8 @@ The references are the only rule source. For a fact they lack, search official s
 
 ## 4. Build the checklist
 
+Open the reply, right after the disclaimer, with one line: "Rules last updated: YYYY-MM. This skill is updated at the start of every month." Take YYYY-MM from the `Data last updated:` line at the top of `references/italy/national.md`. Outside Italy, add that the verified rules cover Italy only.
+
 Four groups, in this order:
 
 1. **Before listing**: regime check, regional registration/code, CIN, safety devices, SCIA if business, city authorisation or ban check, Alloggiati Web credentials, ISTAT portal access, tourist-tax registration.
