@@ -51,7 +51,7 @@ Tourist tax excluded: the host collects it and passes it on, so it is neither re
 - **Regime:** cedolare secca at 21%. **1 apartment: below the business threshold** (more than 2 from tax year 2026), so the 21% rate applies to this unit, designated in the tax return. Sources: [DL 50/2017 art. 4 c.2](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2017-04-24;50~art4!vig=2026-11-25), [L. 199/2025](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199) — last verified: 2026-11
 - **Base:** everything the guest pays, with no costs deducted ([Agenzia Entrate](https://www.agenziaentrate.gov.it/portale/le-locazioni-brevi-e-la-cedolare-secca)) — last verified: 2026-11. That is why a 46% operating margin shrinks to a loss once the mortgage is paid: the tax ignores the financing.
 - **Withholding:** platforms withhold 21% of the gross as an advance ([DL 50/2017 art. 4 c.5](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2017-04-24;50~art4!vig=2026-11-25)) — last verified: 2026-11. At the 21% rate it settles the tax on platform bookings; it is not an extra cost.
-- **2027:** the flat would earn from 2027, when these rules move into the new TUIR (D.Lgs. 117/2026, art. 207–208) amended since: re-check the rates with a commercialista before signing. **Unverified:** IRPEF was not computed: no marginal rate was given.
+- **2027:** the flat would earn from 2027, when these rules move into the new TUIR (D.Lgs. 117/2026, art. 207–208) with the same rates and threshold. **Unverified:** IRPEF was not computed: no marginal rate was given.
 
 ## Scenarios and sensitivity
 
@@ -90,5 +90,5 @@ STR beats the long lets by about a third after tax, just above the 25–30% bar:
 **Potential score: 80/100, strong** (`score-output.txt`). Profitability 30/30, robustness 25/25, demand 14.1/20, regulation 5/15 (unverified), asset and seasonality 6.1/10. The score rates the flat before financing and tax; the cash flow after the mortgage and tax disagrees with the band, and it decides the verdict. Asset fit 0.7 was asked of the buyer: it is not in the handoff block.
 
 - **Regulation:** unverified in the market report. CIN, condo rules and comune rules must be confirmed before the deed.
-- **Rates:** 2026 text; 2027 to re-check (TUIR art. 207–208 amended); the 3+2 reduced rate for Padova unverified.
+- **Rates:** same for 2026 and 2027 (TUIR art. 207–208 from 2027); the 3+2 reduced rate for Padova unverified.
 - **Limits:** ADR and occupancy are market estimates, not booking history; average stay and utilities are estimates; no vacancy for works or a slow first winter beyond the year-1 ramp-up.

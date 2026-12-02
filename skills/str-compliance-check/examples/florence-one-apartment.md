@@ -41,7 +41,7 @@ Facts the skill already has: Italy, Toscana, Florence, whole unit, 1 apartment, 
 
 | # | What | Deadline | Where | Source |
 |---|---|---|---|---|
-| 13 | ISTAT monthly data | Monthly; deadline: check the portal | [toscana.motouristoffice.it](https://toscana.motouristoffice.it/) | last verified: 2026-12 (owner); deadline unverified |
+| 13 | ISTAT monthly data | Monthly, by the 5th of the following month | [toscana.motouristoffice.it](https://toscana.motouristoffice.it/) | last verified: 2026-12 (owner) |
 | 14 | Tourist-tax payments for direct bookings | unverified | Comune portal | unverified — check with the comune |
 | 15 | Annual tourist-tax return, electronic | By 30 June of the following year (2026 rule; see Coming changes) | — | [DL 50/2017 art. 4 c.5-ter](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2017-04-24;50~art4!vig=2026-11-25) — last verified: 2026-11 |
 | 16 | Report changes or suspension to the SUAP | Within 15 days; cessation within 30 | STAR portal | [Regione Toscana](https://www.regione.toscana.it/-/locazioni-brevi-e-turistiche-in-forma-non-imprenditoriale) — last verified: 2026-11 |
@@ -51,8 +51,8 @@ Facts the skill already has: Italy, Toscana, Florence, whole unit, 1 apartment, 
 
 | # | What | Deadline | Where | Source |
 |---|---|---|---|---|
-| 18 | Flat tax (cedolare secca) at 21% on the one unit you designate, or ordinary IRPEF. Your income starts in 2027, under the new TUIR art. 207, amended since: re-check the rate with a commercialista | 2027 tax return | Tax return | [GU n. 152 of 3 Jul 2026, S.O. 26 (PDF)](https://www.gazzettaufficiale.it/eli/gu/2026/07/03/152/so/26/sg/pdf), art. 207 — last verified: 2026-11 (original text; consolidated versions after July 2026 not read) |
-| 19 | Airbnb withholds 21% of the gross as an advance; you deduct it in the return. From 2027 the same rule sits in TUIR art. 208 c.2 | Each payout | — | [GU n. 152 of 3 Jul 2026, S.O. 26 (PDF)](https://www.gazzettaufficiale.it/eli/gu/2026/07/03/152/so/26/sg/pdf), art. 208 — last verified: 2026-11 (original text; consolidated versions after July 2026 not read) |
+| 18 | Flat tax (cedolare secca) at 21% on the one unit you designate, or ordinary IRPEF. Your income starts in 2027: same rates under the new TUIR art. 207 | 2027 tax return | Tax return | [GU n. 152 of 3 Jul 2026, S.O. 26 (PDF)](https://www.gazzettaufficiale.it/eli/gu/2026/07/03/152/so/26/sg/pdf), art. 207 — last verified: 2026-12 |
+| 19 | Airbnb withholds 21% of the gross as an advance; you deduct it in the return. From 2027 the same rule sits in TUIR art. 208 c.2 | Each payout | — | [GU n. 152 of 3 Jul 2026, S.O. 26 (PDF)](https://www.gazzettaufficiale.it/eli/gu/2026/07/03/152/so/26/sg/pdf), art. 208 — last verified: 2026-12 |
 
 ### Not applicable
 
@@ -66,11 +66,10 @@ Facts the skill already has: Italy, Toscana, Florence, whole unit, 1 apartment, 
 
 ### To confirm locally
 
-- ISTAT monthly deadline (row 13): check on the Toscana portal.
 - Tourist-tax payment schedule for direct bookings (row 14): comune.
 - IRPEF vs cedolare secca for your own income (row 18): commercialista.
 
 ### Coming changes
 
-- From 1 Jan 2027 the locazioni brevi tax rules leave DL 50/2017 for the new TUIR (D.Lgs. 117/2026, art. 207–208), amended after July 2026: re-check rates and threshold before the 2027 return.
+- From 1 Jan 2027 the locazioni brevi tax rules leave DL 50/2017 for the new TUIR (D.Lgs. 117/2026, art. 207–208), with the same 21/26% rates and 2-apartment threshold.
 - 2027 tourist-tax rates: the temporary national +€2 may lapse. Re-check row 12 in January.

@@ -70,5 +70,5 @@ Every figure here takes the weakest label of its inputs: **ESTIMATED**.
 - The conservative scenario does not cover the mortgage payment.
 - The base scenario loses money after tax.
 - Cedolare secca is charged on everything the guest pays, before platform fees and costs.
-- From 1 Jan 2027 the rules move into the new TUIR (art. 207-208), amended since: re-check the rates for 2027.
+- From 1 Jan 2027 the rules move into the new TUIR (art. 207-208) with the same rates.
 - Default stress on ADR and occupancy used for: conservative, optimistic. Label those rows ESTIMATED.
