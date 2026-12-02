@@ -3,6 +3,9 @@
 *.private.*
 private/
 
+# Working notes, specs and the local issue tracker: never published
+.scratch/
+
 # Real intake sheets carry personal data. The template is the only spreadsheet that ships.
 *.xlsx
 !skills/str-listing-writer/assets/intake-template.xlsx

@@ -15,7 +15,7 @@ Public agent skills for short-term rental hosts and investors. Italy-first, glob
 - Before you're done: `python tools/sync_shared.py --check`, `check_frontmatter.py`, `check_staleness.py`, `run_self_tests.py`.
 - Testing: `docs/testing.md`. Every new behaviour or fixed failure gets an eval case in `evals/<skill>/<case>/` (the `claude plugin eval` format). A skill ships only when it passes the release gate there.
 
-Spec and build plan: `.scratch/str-skills/spec.md`.
+Spec and build plan: `.scratch/str-skills/spec.md` (local only: `.scratch/` is git-ignored).
 
 ## Agent skills
 
