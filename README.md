@@ -3,9 +3,9 @@
 [![CI](https://github.com/SimoneGuarneri/str-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/SimoneGuarneri/str-skills/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**Agent skills for people who run short-term rentals in Italy.** Four of them: one writes your Airbnb and Booking.com listing, one lists every legal duty for your flat with the official source behind it, one estimates what a property could earn, and one takes a deal from gross revenue to net after Italian tax. They run in Claude Code or in any agent that reads `SKILL.md` folders, and they need no API keys.
+**Agent skills for people who run short-term rentals in Italy.** I wrote these four for the homes I manage. One writes your Airbnb and Booking.com listing, one lists every legal duty for your flat with the official source behind it, one estimates what a property could earn, and the last takes a deal from gross revenue to net, Italian tax included. They run in the Claude app, in Claude Code or in any agent that reads `SKILL.md` folders, and you won't need an API key for any of them. The overview page is at [simoneguarneri.com/en/str-skills](https://simoneguarneri.com/en/str-skills/).
 
-> **In italiano.** Quattro skill per chi gestisce affitti brevi: scrivono gli annunci Airbnb e Booking in italiano e inglese, elencano gli adempimenti (CIN, Alloggiati Web, ISTAT, tassa di soggiorno) con la fonte ufficiale di ogni regola, stimano quanto può rendere un immobile e fanno il conto economico con la cedolare secca. Scrivi in italiano e ti rispondono in italiano.
+> **In italiano.** Quattro skill che ho scritto per le case che gestisco. Una scrive gli annunci Airbnb e Booking in italiano e inglese, una elenca gli adempimenti (CIN, Alloggiati Web, ISTAT, tassa di soggiorno) con la fonte ufficiale di ogni regola, una stima quanto può rendere un immobile e l’ultima porta un investimento dal lordo al netto, cedolare secca compresa. Scrivi in italiano e ti rispondono in italiano; non servono chiavi API. La pagina di presentazione è su [simoneguarneri.com/str-skills](https://simoneguarneri.com/str-skills/).
 
 ## Why this exists
 
@@ -17,7 +17,7 @@ So these skills don't answer from memory. Each rule lives in a reference file ne
 
 | Skill | Ask it something like | What you get |
 |---|---|---|
-| **`str-listing-writer`** | *"Scrivimi l'annuncio per il mio bilocale a Trastevere"* | Every Airbnb text field and the Booking.com blocks, in Italian and English, with at least six titles per language and a photo order with captions. A script checks every character limit before you see the text. |
+| **`str-listing-writer`** | *"Scrivimi l'annuncio per il mio bilocale a Trastevere"* | Every Airbnb text field and the Booking.com blocks, in Italian and English, with at least six titles per language and a photo order with captions. A script checks every character limit before you see the text, and an amenity nobody confirmed becomes a question, never a promise to the guest. |
 | **`str-compliance-check`** | *"What do I need to rent out my flat in Florence?"* | A checklist in four groups (before listing, per booking, periodic, tax). Each row has a deadline, the portal to use and the official source with its `last verified` month. |
 | **`str-market-research`** | *"Quanto rende un trilocale a Bologna su Airbnb?"* | Nightly rate, occupancy and seasonality from public data or comps you paste, three scenarios, gross to net and a 0–100 score broken into its five parts. It asks for your own guess before it shows any data. |
 | **`str-deal-analyzer`** | *"Is this flat worth buying at €215k with a 70% mortgage?"* | Gross to net with Italian tax (cedolare secca, the two-apartment threshold), break-even occupancy, payback, a 3×3 sensitivity table, short vs medium vs long-term letting, and a verdict naming the one number that would change it. |
@@ -97,6 +97,10 @@ The same flat scores 80/100 on the market score, which rates the property before
 
 ## Install
 
+**Claude app (claude.ai or desktop)**
+
+First go to Settings → Capabilities and turn on "Create and edit files", since the scripts won't run without it. Then open Customize → Plugins → Add marketplace, enter `SimoneGuarneri/str-skills`, find the plugin under Discover and press Add.
+
 **Claude Code**
 
 ```
@@ -104,17 +108,21 @@ The same flat scores 80/100 on the market score, which rates the property before
 /plugin install str-skills@str-skills
 ```
 
-**Any other agent:** copy a folder from `skills/` into your agent's skills directory. Each folder carries everything it needs, including its own copy of the shared files.
-
 There are no commands to learn. Ask in plain Italian or English and Claude picks the skill from what you wrote.
+
+**Manual install**
+
+- **Other agents:** copy a folder from `skills/` into your agent's skills directory. Each folder carries its own copy of the shared files and needs nothing beyond Python 3 and its standard library; no API keys.
+- **One skill on claude.ai:** zip its folder so the folder sits at the root of the zip, then upload it under Customize → Skills → Upload a skill.
+- **PDF reports:** reports come out in Markdown. The PDF version needs Playwright, so ask for it in Claude Code or in an agent that has Playwright installed.
 
 ## How it's built
 
-- **Rules with receipts.** The reference files hold 131 `last verified` stamps (December 2026), each beside a link to Normattiva, the Gazzetta Ufficiale, the Agenzia delle Entrate or a regional or comune page. CI fails when a stamp turns 12 months old. The data is re-checked at the start of every month, and the compliance skill opens each answer with the month of the last update.
+- **A source for every rule.** The reference files hold 131 `last verified` stamps (December 2026), each beside a link to Normattiva, the Gazzetta Ufficiale, the Agenzia delle Entrate or a regional or comune page. CI fails when a stamp turns 12 months old. The data is re-checked at the start of every month, and the compliance skill opens each answer with the month of the last update.
 - **REAL or ESTIMATED on every number.** A figure from a named, dated source is REAL; an assumption is ESTIMATED, with the reason beside it. A computed figure takes the weakest label among its inputs, so a guess can't hide inside a total.
 - **Your guess comes first.** Market research asks for your own estimate before it opens any data, because a guess made after seeing the numbers only echoes them. The report then puts your guess next to the data and explains each gap.
 - **Math in code.** The market score, the deal calculator and the character-limit checker are plain Python (standard library only), each with a `--self-test` built on hand-checked numbers.
-- **Italy in depth, everywhere else honest.** For Italy the skills know the national rules, the ISTAT portal of each region, tourist tax by comune and city rules for Florence, Venice, Bologna and Milan. Elsewhere they work through a checklist of what to look up locally and how to tell a reliable source from a weak one.
+- **Italy in depth, a checklist elsewhere.** For Italy the skills know the national rules, the ISTAT portal of each region, tourist tax by comune and city rules for Florence, Venice, Bologna and Milan. Elsewhere they work through a checklist of what to look up locally and how to tell a reliable source from a weak one.
 - **No real data.** Examples and test cases are synthetic. Private overlays, like your own brand's tone of voice, stay git-ignored.
 
 The design decisions behind these are written up as ADRs in [`docs/adr`](docs/adr).
@@ -135,9 +143,6 @@ Scores come from the latest full run of each suite (November 2026, one run per c
 **Routing.** 51 realistic first messages in English and Italian, typos and near-misses included; 10 of them are rental questions that none of the skills should take, like a reply to a guest review. Over three runs each, 151 of 153 went to the right place, no message reached the wrong skill, and none of the ten triggered one.
 
 **CI on every push** checks each skill's frontmatter (descriptions over 500 characters get silently dropped from Claude's skill list), the shared files against their copies, the age of every `last verified` stamp, every script's self-test, and that each worked example still passes its own scripts.
-
-**Status:** in testing. The skills run end to end and CI is green; the last steps of the release gate, three-run evals and tests on real properties, are under way.
-
 ## Repo layout
 
 ```
@@ -152,9 +157,9 @@ tools/       CI checks and the routing test runner
 docs/        testing approach and ADRs
 ```
 
-## Not legal or tax advice
+## Not legal, tax or financial advice
 
-The compliance and deal skills produce checklists and estimates with their sources linked. Before you rely on anything that matters, check it with a commercialista or your comune.
+The compliance and deal skills produce checklists and estimates, and both come with their sources linked. Before you rely on anything that matters, check it with an accountant (commercialista) or your comune.
 
 ## Contributing
 
@@ -162,6 +167,6 @@ To add a country, create `references/<country>.md` in the skill it applies to, w
 
 ## About
 
-Built by [Simone Guarneri](https://simoneguarneri.com) from work on short-term rentals in Italy and the software that runs them. If you build agent tooling or work in hospitality tech and want to compare notes, the contact details are on the site.
+Built by [Simone Guarneri](https://simoneguarneri.com) out of managing short-term rentals in Italy and writing the software that runs them; the skills have [their own page](https://simoneguarneri.com/en/str-skills/) there. If you build agent tooling or work in hospitality tech and want to compare notes, my contact details are on the site.
 
 MIT licensed.
