@@ -2,8 +2,9 @@
 
 [![CI](https://github.com/SimoneGuarneri/str-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/SimoneGuarneri/str-skills/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Works best with Claude](https://img.shields.io/badge/works_best_with-Claude-D97757)](https://claude.ai)
 
-**Agent skills for people who run short-term rentals in Italy.** I wrote these four for the homes I manage. One writes your Airbnb and Booking.com listing, one lists every legal duty for your flat with the official source behind it, one estimates what a property could earn, and the last takes a deal from gross revenue to net, Italian tax included. They run in the Claude app, in Claude Code or in any agent that reads `SKILL.md` folders, and you won't need an API key for any of them. The overview page is at [simoneguarneri.com/en/str-skills](https://simoneguarneri.com/en/str-skills/).
+**AI skills for people who run short-term rentals in Italy.** I wrote these four for the homes I manage. One writes your Airbnb and Booking.com listing, one lists every legal duty for your flat with the official source behind it, one estimates what a property could earn, and the last takes a deal from gross revenue to net, Italian tax included. They work best with Claude, in the Claude app or in Claude Code, though any agent that reads `SKILL.md` folders can run them, and none of them needs an API key. The overview page is at [simoneguarneri.com/en/str-skills](https://simoneguarneri.com/en/str-skills/).
 
 > **In italiano.** Quattro skill che ho scritto per le case che gestisco. Una scrive gli annunci Airbnb e Booking in italiano e inglese, una elenca gli adempimenti (CIN, Alloggiati Web, ISTAT, tassa di soggiorno) con la fonte ufficiale di ogni regola, una stima quanto può rendere un immobile e l’ultima porta un investimento dal lordo al netto, cedolare secca compresa. Scrivi in italiano e ti rispondono in italiano; non servono chiavi API. La pagina di presentazione è su [simoneguarneri.com/str-skills](https://simoneguarneri.com/str-skills/).
 
@@ -117,7 +118,7 @@ There are no commands to learn. Ask in plain Italian or English and Claude picks
 - **Other agents:** copy a folder from `skills/` into your agent's skills directory. Each folder carries its own copy of the shared files and needs nothing beyond Python 3 and its standard library; no API keys.
 - **One skill on claude.ai:** zip its folder so the folder sits at the root of the zip, then upload it under Customize → Skills → Upload a skill.
 - **PDF reports:** reports come out in Markdown. The PDF version needs Playwright, so ask for it in Claude Code or in an agent that has Playwright installed.
-- **Optional:** install [anti-ai-slop-writing](https://github.com/jalaalrd/anti-ai-slop-writing) or [humanizer](https://github.com/blader/humanizer) alongside, and the listing and report text gets a second pass through it.
+- **Optional:** install [humanizer](https://github.com/blader/humanizer) or [anti-ai-slop-writing](https://github.com/jalaalrd/anti-ai-slop-writing) alongside, and the listing and report text gets a second pass through it.
 
 ## How it's built
 
@@ -126,7 +127,7 @@ There are no commands to learn. Ask in plain Italian or English and Claude picks
 - **Your guess comes first.** Market research asks for your own estimate before it opens any data, because a guess made after seeing the numbers only echoes them. The report then puts your guess next to the data and explains each gap.
 - **Math in code.** The market score, the deal calculator and the character-limit checker are plain Python (standard library only), each with a `--self-test` built on hand-checked numbers.
 - **Italy in depth, a checklist elsewhere.** For Italy the skills know the national rules, the ISTAT portal of each region, tourist tax by comune and city rules for Florence, Venice, Bologna and Milan. Elsewhere they work through a checklist of what to look up locally and how to tell a reliable source from a weak one.
-- **No AI-sounding prose.** Listings and market reports follow the style rules in [`shared/style-rules.md`](shared/style-rules.md): facts first, no inflated words, downsides said plainly. If you also have [anti-ai-slop-writing](https://github.com/jalaalrd/anti-ai-slop-writing) or [humanizer](https://github.com/blader/humanizer) installed, every piece of text a guest or reader will see goes through it too. Neither ships with str-skills and neither is required ([ADR 0002](docs/adr/0002-zero-dependency.md)); without them the skills fall back on the rules file.
+- **No AI-sounding prose.** Listings and market reports follow the style rules in [`shared/style-rules.md`](shared/style-rules.md): facts first, no inflated words, downsides said plainly. If you also have [humanizer](https://github.com/blader/humanizer) or [anti-ai-slop-writing](https://github.com/jalaalrd/anti-ai-slop-writing) installed, every piece of text a guest or reader will see goes through it too. Neither ships with str-skills and neither is required ([ADR 0002](docs/adr/0002-zero-dependency.md)); without them the skills fall back on the rules file.
 - **Private files stay out of git.** Overlays like your own brand's tone of voice are git-ignored, so you can keep them next to the skills without publishing them.
 
 The design decisions behind these are written up as ADRs in [`docs/adr`](docs/adr).
