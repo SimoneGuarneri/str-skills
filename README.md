@@ -83,6 +83,8 @@ Asset and seasonality      6.3/10   off-peak revenue 69%
 ```
 
 The demand is there; the €950 rent eats the margin. The report names the lever: at €750 a month the score rises to 47/100.
+
+The full report, with the comps, the three scenarios and the handoff block: [`synthetic-bologna/report.md`](skills/str-market-research/examples/synthetic-bologna/report.md)
 </details>
 
 <details>
@@ -93,6 +95,8 @@ The demand is there; the €950 rent eats the margin. The report names the lever
 > **Lever: the down payment.** At 45% down the base turns to +€176 a year after tax; at 50% down, +€814.
 
 The same flat scores 80/100 on the market score, which rates the property before financing and tax. The report shows both and lets the cash flow decide.
+
+Full analysis, sensitivity table included: [`synthetic-padova/report.md`](skills/str-deal-analyzer/examples/synthetic-padova/report.md)
 </details>
 
 ## Install
