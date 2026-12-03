@@ -43,8 +43,6 @@ Market research ends with a short YAML block (`str_handoff`) holding the base-ca
 
 ## What the output looks like
 
-All examples in the repo use invented properties and data.
-
 <details>
 <summary><b>Listing titles</b>, with the character counts the script checked (a flat in Trastevere)</summary>
 
@@ -54,7 +52,7 @@ All examples in the repo use invented properties and data.
 | 2 | [Roof Terrace & AC] Casa Gelsomino Trastevere | 45 |
 | 3 | Trastevere 2BR with Roof Terrace - Casa Gelsomino | 49 |
 
-The full run, with the Italian version, every Airbnb field, the Booking blocks and the photo order: [`examples/synthetic-trastevere`](skills/str-listing-writer/examples/synthetic-trastevere/output.md)
+The full run, with the Italian version, every Airbnb field, the Booking blocks and the photo order: [the Trastevere example](skills/str-listing-writer/examples/synthetic-trastevere/output.md)
 </details>
 
 <details>
@@ -84,7 +82,7 @@ Asset and seasonality      6.3/10   off-peak revenue 69%
 
 The demand is there; the €950 rent eats the margin. The report names the lever: at €750 a month the score rises to 47/100.
 
-The full report, with the comps, the three scenarios and the handoff block: [`synthetic-bologna/report.md`](skills/str-market-research/examples/synthetic-bologna/report.md)
+The full report, with the comps, the three scenarios and the handoff block: [the Bologna report](skills/str-market-research/examples/synthetic-bologna/report.md)
 </details>
 
 <details>
@@ -96,7 +94,7 @@ The full report, with the comps, the three scenarios and the handoff block: [`sy
 
 The same flat scores 80/100 on the market score, which rates the property before financing and tax. The report shows both and lets the cash flow decide.
 
-Full analysis, sensitivity table included: [`synthetic-padova/report.md`](skills/str-deal-analyzer/examples/synthetic-padova/report.md)
+Full analysis, sensitivity table included: [the Padova report](skills/str-deal-analyzer/examples/synthetic-padova/report.md)
 </details>
 
 ## Install
@@ -127,7 +125,7 @@ There are no commands to learn. Ask in plain Italian or English and Claude picks
 - **Your guess comes first.** Market research asks for your own estimate before it opens any data, because a guess made after seeing the numbers only echoes them. The report then puts your guess next to the data and explains each gap.
 - **Math in code.** The market score, the deal calculator and the character-limit checker are plain Python (standard library only), each with a `--self-test` built on hand-checked numbers.
 - **Italy in depth, a checklist elsewhere.** For Italy the skills know the national rules, the ISTAT portal of each region, tourist tax by comune and city rules for Florence, Venice, Bologna and Milan. Elsewhere they work through a checklist of what to look up locally and how to tell a reliable source from a weak one.
-- **No real data.** Examples and test cases are synthetic. Private overlays, like your own brand's tone of voice, stay git-ignored.
+- **Private files stay out of git.** Overlays like your own brand's tone of voice are git-ignored, so you can keep them next to the skills without publishing them.
 
 The design decisions behind these are written up as ADRs in [`docs/adr`](docs/adr).
 
@@ -163,7 +161,7 @@ docs/        testing approach and ADRs
 
 ## Not legal, tax or financial advice
 
-The compliance and deal skills produce checklists and estimates, and both come with their sources linked. Before you rely on anything that matters, check it with an accountant (commercialista) or your comune.
+The compliance and deal skills give you checklists and figures with their sources linked, but before you decide anything, check with a professional: an accountant (commercialista), a lawyer or a financial adviser. The homes and figures in the examples are made up.
 
 ## Contributing
 
