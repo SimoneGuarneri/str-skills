@@ -117,6 +117,7 @@ There are no commands to learn. Ask in plain Italian or English and Claude picks
 - **Other agents:** copy a folder from `skills/` into your agent's skills directory. Each folder carries its own copy of the shared files and needs nothing beyond Python 3 and its standard library; no API keys.
 - **One skill on claude.ai:** zip its folder so the folder sits at the root of the zip, then upload it under Customize → Skills → Upload a skill.
 - **PDF reports:** reports come out in Markdown. The PDF version needs Playwright, so ask for it in Claude Code or in an agent that has Playwright installed.
+- **Optional:** install [anti-ai-slop-writing](https://github.com/jalaalrd/anti-ai-slop-writing) or [humanizer](https://github.com/blader/humanizer) alongside, and the listing and report text gets a second pass through it.
 
 ## How it's built
 
@@ -125,6 +126,7 @@ There are no commands to learn. Ask in plain Italian or English and Claude picks
 - **Your guess comes first.** Market research asks for your own estimate before it opens any data, because a guess made after seeing the numbers only echoes them. The report then puts your guess next to the data and explains each gap.
 - **Math in code.** The market score, the deal calculator and the character-limit checker are plain Python (standard library only), each with a `--self-test` built on hand-checked numbers.
 - **Italy in depth, a checklist elsewhere.** For Italy the skills know the national rules, the ISTAT portal of each region, tourist tax by comune and city rules for Florence, Venice, Bologna and Milan. Elsewhere they work through a checklist of what to look up locally and how to tell a reliable source from a weak one.
+- **No AI-sounding prose.** Listings and market reports follow the style rules in [`shared/style-rules.md`](shared/style-rules.md): facts first, no inflated words, downsides said plainly. If you also have [anti-ai-slop-writing](https://github.com/jalaalrd/anti-ai-slop-writing) or [humanizer](https://github.com/blader/humanizer) installed, every piece of text a guest or reader will see goes through it too. Neither ships with str-skills and neither is required ([ADR 0002](docs/adr/0002-zero-dependency.md)); without them the skills fall back on the rules file.
 - **Private files stay out of git.** Overlays like your own brand's tone of voice are git-ignored, so you can keep them next to the skills without publishing them.
 
 The design decisions behind these are written up as ADRs in [`docs/adr`](docs/adr).
