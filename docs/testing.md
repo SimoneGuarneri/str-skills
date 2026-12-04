@@ -1,6 +1,6 @@
 # How the skills are tested
 
-There are five layers, from cheapest to most expensive. A skill is published only when it passes the release gate at the bottom.
+There are five layers, from cheapest to most expensive. A skill is published only when it passes the release gate at the bottom. The first release is the exception: see the note under the gate.
 
 ## 1. Static checks (free, every push, CI)
 
@@ -61,6 +61,10 @@ Run each skill on 2–3 of your own properties, with the real inputs in the git-
 - [ ] Owner has read every output in the report and has no open notes
 - [ ] Dogfooded on at least 2 real properties
 - [ ] Compliance only: owner has clicked every source link once; afterwards, re-verify quarterly (CI flags anything older than 12 months)
+
+## First release (December 2026)
+
+All four skills went public together with some boxes above still open. `str-deal-analyzer` and `str-listing-writer` beat plain Claude by less than +0.25 on average, and a few cases where plain Claude scores as high still lack their one-line explanation. Next round: raise those two skills and explain those cases, then run evals and routing again at `--runs 3` in the evals workflow.
 
 ## Iteration loop
 

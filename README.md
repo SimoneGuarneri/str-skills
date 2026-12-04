@@ -143,7 +143,7 @@ Five layers, described in [`docs/testing.md`](docs/testing.md). The one that mat
 | `str-listing-writer` | 8 | 94% | 75% |
 | `str-deal-analyzer` | 8 | 100% | 78% |
 
-Scores come from the latest full run of each suite (November 2026, one run per case). The ninth compliance case was added in December and scored 100% with the skill against 0% without on its first run.
+Scores come from the latest full run of each suite (November 2026, three runs per case). The ninth compliance case was added in December and scored 100% with the skill against 0% without on its first run.
 
 **Routing.** 51 realistic first messages in English and Italian, typos and near-misses included; 10 of them are rental questions that none of the skills should take, like a reply to a guest review. Over three runs each, 151 of 153 went to the right place, no message reached the wrong skill, and none of the ten triggered one.
 
